@@ -1,6 +1,7 @@
 # Simple Dropdown module
 
-  🧱 Tech Stack & Tools<br>
+🧱 Tech Stack & Tools<br>
+
 <ul>
   <li>HTML5, CSS3, JavaScript (ES6+)</li>
 

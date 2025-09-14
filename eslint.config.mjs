@@ -10,12 +10,15 @@ export default defineConfig([
     plugins: { js },
     extends: ['js/recommended'],
     languageOptions: { globals: { ...globals.browser, ...globals.node } },
+    rules: {
+      'no-unused-vars': ['warn']
+    }
   },
   eslintPluginPrettier,
   {
     files: ['**/*.css'],
     plugins: { css },
     language: 'css/css',
-    extends: ['css/recommended'],
-  },
+    extends: ['css/recommended']
+  }
 ]);

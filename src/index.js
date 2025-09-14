@@ -1,3 +1,7 @@
-const hello = 'hello';
+import Dropdown from './Dropdown.js';
+import './styles/main.css';
 
-console.log(hello);
+document.addEventListener('DomContentLoaded', () => {
+  const dropDown = new Dropdown();
+  dropDown.initDropdown();
+});
