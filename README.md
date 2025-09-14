@@ -1,4 +1,4 @@
-# webpack-template
+# Simple Dropdown module
 
   🧱 Tech Stack & Tools<br>
 <ul>
