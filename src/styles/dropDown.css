@@ -1,0 +1,40 @@
+.dropdown-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+  position: relative;
+  margin-bottom: 50px;
+}
+
+.dropdown-btn {
+  padding: 10px 20px;
+  font-family: Arial, Helvetica, sans-serif;  
+  font-size: 20px;
+  font-weight: bold;
+  border: 5px solid black;
+  cursor: pointer;
+}
+
+.dropdown-items {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  position: absolute;
+  bottom: -150px;
+  
+  padding: 10px 20px;
+
+  /* toggle */
+  visibility: hidden;
+}
+
+.dropdown-item {
+  background-color: aquamarine;
+  padding: 10px 20px;
+  cursor: pointer;
+}
+
+.visible {
+  visibility: visible;
+}

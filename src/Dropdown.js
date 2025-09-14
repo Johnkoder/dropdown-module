@@ -1,8 +1,9 @@
 import './index.html';
+import './styles/dropDown.css';
 
 export default class Dropdown {
-  constructor() {
-    this.dropDownContainer = document.querySelector('.dropdown-container');
+  constructor(el) {
+    this.dropDownContainer = el;
     this.dropDownBtn = this.dropDownContainer.querySelector('.dropdown-btn');
     this.dropDownItems = this.dropDownContainer.querySelector('.dropdown-items');
     this.dropDownItem = this.dropDownItems.querySelector('.dropdown-item');
@@ -18,7 +19,7 @@ export default class Dropdown {
 
   handleDropDownBtn() {
     this.dropDownBtn.addEventListener('click', () => {
-      console.log('hi');
+      this.dropDownItems.classList.toggle('visible');
     });
   }
 }
